@@ -1,0 +1,25 @@
+{
+  "name": "@ai-native-solutions/kardv5-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sovereign paralegal. Tribunal skeletons + negotiation letters + counter-argument generation. Snap-in FallHub module. MIT. · SPINE + F(S⃗) + κ bands + 6 ops",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": ["src/", "dist/", "README.md", "LICENSE"],
+  "keywords": ["sovereign", "estate", "isa", "konomi", "framework"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/kardv5-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/kardv5-sdk/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
